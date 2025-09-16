@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+header {
+    background: #2c2c2c;
+    padding: 10px;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+.logo {
+    height: 50px;
+}
+.hero {
+    background: url('assets/logo-preto.png') no-repeat center;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+.hero .btn {
+    background: #6a9f50;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+section {
+    padding: 40px 20px;
+}
+footer {
+    background: #2c2c2c;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
